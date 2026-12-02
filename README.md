@@ -1,114 +1,76 @@
-# Álvaro Pires de Souza — Portfólio
+# Álvaro Pires — Portfólio
 
-Portfólio pessoal desenvolvido para apresentar minha formação técnica em TI, projetos, competências, certificações e experiências ligadas à tecnologia.
+Portfólio profissional de **Álvaro Pires de Souza**, desenvolvedor de software em início de carreira, com foco em backend, engenharia de software e dados.
+
+**Acesse:** https://alvaro3105.github.io/Portfolio/
 
 ## Sobre o projeto
 
-A proposta do site é reunir em um único lugar as informações mais relevantes do meu perfil profissional, com foco na busca pela primeira oportunidade em Tecnologia da Informação.
+Site estático, de uma página, feito sem frameworks e sem etapa de build, publicado no GitHub Pages.
+A identidade visual usa um tema escuro em grafite com um único acento âmbar (referência discreta ao terminal), tipografia Bricolage Grotesque + IBM Plex Sans + IBM Plex Mono e uma grade pontilhada como elemento gráfico.
 
-O design segue uma identidade visual escura e moderna, com azul e roxo como cores de destaque. O projeto prioriza leitura, responsividade, acessibilidade e uma apresentação profissional, evitando excesso de efeitos visuais.
+### Seções
 
-## Principais recursos
+1. **Início:** apresentação, chamada para projetos e contato e um terminal com commits reais do ExplAIner.
+2. **Sobre:** trajetória, áreas de interesse e informações rápidas.
+3. **Tecnologias:** agrupadas por categoria, com um indicador honesto: *aplicado em projetos* ou *fundamentos/em estudo* (sem porcentagens).
+4. **Projetos:** ExplAIner em destaque (galeria, problema, funcionalidades e participação), Helpdesk API, Números que Falam (IBGE) e outros estudos.
+5. **Formação:** COTEMIG e PUC Minas, cursos e certificados (com PDFs).
+6. **Contato:** e-mail com botão de copiar, LinkedIn, GitHub e currículo em PDF.
 
-- layout responsivo para desktop, tablet e celular;
-- navegação fixa e menu adaptado para dispositivos móveis;
-- versão em Português e Inglês com preferência salva no navegador;
-- animação de terminal discreta;
-- animações de entrada utilizando `IntersectionObserver`;
-- suporte a `prefers-reduced-motion`;
-- seção de projetos selecionados;
-- seção de formação, comunidade, voluntariado e certificações;
-- botão "Ver todos" para cursos e certificações, com link direto para o PDF de cada certificado;
-- currículo em PDF disponível para download;
-- foco visível (`:focus-visible`) para navegação por teclado;
-- favicon, canonical e Open Graph/Twitter Card configurados para SEO;
-- links diretos para GitHub, LinkedIn e e-mail.
+### Recursos
 
-## Tecnologias
-
-- HTML5
-- CSS3
-- JavaScript Vanilla
-- Git e GitHub
-- compatível com publicação no GitHub Pages
-
-Não foi utilizado framework JavaScript porque a complexidade atual do projeto não exige React, Vue ou outra biblioteca. A proposta é manter o portfólio simples, rápido e fácil de manter.
+- Layout responsivo (testado de 360 px a 1440 px), sem rolagem horizontal.
+- Menu mobile acessível (`aria-expanded`, fecha com Esc, com clique fora ou ao escolher um link).
+- Link do menu destacado conforme a seção visível.
+- Animações discretas que respeitam `prefers-reduced-motion`; o conteúdo continua visível sem JavaScript.
+- Link para pular ao conteúdo, foco visível e contraste AA em todas as cores de texto.
+- SEO: `title`/`description`, canonical, Open Graph e Twitter Card com imagem própria (1200×630), dados estruturados (`Person`), `robots.txt` e `sitemap.xml`.
+- Imagens em WebP, com dimensões declaradas e carregamento tardio.
 
 ## Estrutura
 
 ```text
 Portfolio/
+├── index.html                 # todo o conteúdo (HTML semântico)
 ├── assets/
-│   ├── css/
-│   │   └── style.css
+│   ├── css/style.css          # tokens de design, componentes e responsividade
+│   ├── js/main.js             # menu, seção ativa, galeria, copiar e-mail, animações
 │   ├── images/
-│   │   ├── perfil.jpg
-│   │   ├── google-io.jpg
-│   │   ├── minas-summit.jpg
-│   │   ├── world-creativity-day.jpg
-│   │   └── favicon.svg
-│   ├── docs/
-│   │   ├── Curriculo_Alvaro_Pires_de_Souza.pdf
-│   │   └── certificados/
-│   │       ├── cisco-fundamentos-hardware.pdf
-│   │       ├── cisco-conscientizacao-digital.pdf
-│   │       ├── cisco-introducao-ia-moderna.pdf
-│   │       ├── cisco-using-computer-mobile-devices.pdf
-│   │       ├── fundacao-bradesco-site-simples.pdf
-│   │       ├── coletivo-coca-cola-jovem.pdf
-│   │       └── google-io-extended-participacao.pdf
-│   └── js/
-│       └── main.js
-├── index.html
-└── README.md
+│   │   ├── projetos/          # capturas do ExplAIner
+│   │   ├── retrato.webp
+│   │   ├── og-image.png       # imagem de compartilhamento
+│   │   ├── favicon.svg
+│   │   └── apple-touch-icon.png
+│   └── docs/                  # currículo e certificados em PDF
+├── robots.txt
+└── sitemap.xml
 ```
 
-## Projetos apresentados
+## Como atualizar
 
-O portfólio destaca atualmente:
-
-- **Helpdesk API** — Python, Flask, SQLAlchemy e API REST;
-- **ExplAIner** — projeto em equipe com Python, Flask, SQLAlchemy e testes;
-- **Projeto CRUD Varejo** — C# e Windows Forms;
-- **API REST de Questões** — PHP, Laravel 12, Eloquent e SQLite/MySQL;
-- **CRUD de Veículos** — PHP, PDO e MySQL.
-
-Todos são apresentados de acordo com seu contexto real, incluindo a identificação de projetos acadêmicos.
+- **Textos e projetos:** tudo está em `index.html`. Cada projeto secundário é um `<article class="project">`; copie um bloco existente para criar outro.
+- **Tecnologias:** em `#tecnologias`, use `class="used"` para o que já foi aplicado em projetos e `class="study"` para fundamentos em estudo.
+- **Cores e tipografia:** altere os tokens no início de `assets/css/style.css` (`:root`).
+- **Currículo:** substitua `assets/docs/Curriculo_Alvaro_Pires_de_Souza.pdf` mantendo o mesmo nome.
+- **Data no sitemap:** atualize `lastmod` em `sitemap.xml` quando fizer mudanças grandes.
 
 ## Executar localmente
-
-Clone o repositório:
 
 ```bash
 git clone https://github.com/Alvaro3105/Portfolio.git
 cd Portfolio
-```
-
-Depois abra `index.html` no navegador ou inicie um servidor local:
-
-```bash
 python -m http.server 8000
 ```
 
-Acesse:
+Acesse `http://localhost:8000`.
 
-```text
-http://localhost:8000
-```
+## Publicação
+
+O site é publicado pelo GitHub Pages a partir da branch e da pasta definidas em *Settings → Pages* (por padrão, `main` e `/ (root)`). Basta enviar as alterações para essa branch; não há build. Todos os caminhos são relativos, então o site funciona em `/Portfolio/`.
 
 ## Contato
 
-**Álvaro Pires de Souza**
-
-- GitHub: [Alvaro3105](https://github.com/Alvaro3105)
 - LinkedIn: [alvaro-pires-de-souza](https://www.linkedin.com/in/alvaro-pires-de-souza/)
-
-
-## Fotos desta versão
-
-- `perfil.jpg` — foto principal no Hero;
-- `google-io.jpg` — Google I/O Extended Belo Horizonte;
-- `minas-summit.jpg` — Minas Summit;
-- `world-creativity-day.jpg` — registro de voluntariado no World Creativity Day.
-
-Esta pasta pode ser aberta diretamente no VS Code. Para visualizar com caminhos locais funcionando corretamente, use a extensão Live Server ou rode `python -m http.server 8000` na raiz do projeto.
+- GitHub: [Alvaro3105](https://github.com/Alvaro3105)
+- E-mail: ap4321316@gmail.com
