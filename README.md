@@ -15,7 +15,7 @@ A identidade visual usa um tema escuro em grafite com um único acento âmbar (r
 2. **Sobre:** trajetória, áreas de interesse e informações rápidas.
 3. **Tecnologias:** agrupadas por categoria, com um indicador honesto: *aplicado em projetos* ou *fundamentos/em estudo* (sem porcentagens).
 4. **Projetos:** ExplAIner em destaque (galeria, problema, funcionalidades e participação), Helpdesk API, Números que Falam (IBGE) e outros estudos.
-5. **Formação:** COTEMIG e PUC Minas, cursos e certificados (com PDFs) e eventos.
+5. **Formação:** COTEMIG e PUC Minas, cursos e certificados (com PDFs).
 6. **Contato:** e-mail com botão de copiar, LinkedIn, GitHub e currículo em PDF.
 
 ### Recursos
@@ -38,7 +38,6 @@ Portfolio/
 │   ├── js/main.js             # menu, seção ativa, galeria, copiar e-mail, animações
 │   ├── images/
 │   │   ├── projetos/          # capturas do ExplAIner
-│   │   ├── eventos/           # fotos de eventos
 │   │   ├── retrato.webp
 │   │   ├── og-image.png       # imagem de compartilhamento
 │   │   ├── favicon.svg
