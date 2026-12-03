@@ -1,23 +1,24 @@
 /* Álvaro Pires · portfólio
-   Azul cobalto, papel claro e um amarelo tirado da foto do DevFest.
+   Tema escuro azul-marinho, destaques em azul e um amarelo tirado da foto do DevFest.
    Fonte: Archivo (a largura muda entre títulos e texto). */
 
 :root {
-  --blue: #2347c8;
-  --blue-deep: #16307f;
-  --navy: #0c1640;
-  --blue-soft: #e2e8fa;
+  --brand: #2f55e0;
+  --blue: #86a0ff;
+  --blue-deep: #b8c7ff;
+  --navy: #060a15;
+  --blue-soft: #18244a;
   --amber: #e0a32e;
 
-  --paper: #f5f2ea;
-  --paper-2: #ebe5d8;
-  --card: #fffdf8;
-  --ink: #121a33;
-  --ink-soft: #4a5068;
-  --line: #d8d0bf;
+  --paper: #0a0f1e;
+  --paper-2: #0d1426;
+  --card: #121a30;
+  --ink: #e8ecf6;
+  --ink-soft: #a3adc6;
+  --line: #243050;
 
-  --on-blue: #f7f5ef;
-  --on-blue-soft: #d3dbf6;
+  --on-blue: #f4f6fc;
+  --on-blue-soft: #c5cfee;
 
   --wrap: 1160px;
   --radius: 10px;
@@ -53,7 +54,7 @@ a:hover { color: var(--blue-deep); }
 code { font-family: var(--mono); font-size: .88em; background: var(--blue-soft); padding: .1em .35em; border-radius: 4px; }
 
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 2px; }
-.site-head :focus-visible, .hero :focus-visible, .contact :focus-visible, .foot :focus-visible { outline-color: var(--amber); }
+.contact :focus-visible { outline-color: var(--amber); }
 
 .wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 28px; }
 
@@ -69,20 +70,20 @@ code { font-family: var(--mono); font-size: .88em; background: var(--blue-soft);
 .skip-link:focus { top: 12px; }
 
 /* ---------- Cabeçalho ---------- */
-.site-head { background: var(--blue); color: var(--on-blue); }
+.site-head { background: var(--paper); color: var(--on-blue); border-bottom: 1px solid var(--line); }
 .head-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; }
 .mark {
   display: grid; place-items: center; width: 44px; height: 44px;
   border: 2px solid var(--on-blue); border-radius: 6px;
   color: var(--on-blue); text-decoration: none; font-weight: 800; font-stretch: 112%; letter-spacing: .02em;
 }
-.mark:hover { background: var(--on-blue); color: var(--blue); }
+.mark:hover { background: var(--on-blue); color: var(--paper); }
 .nav { display: flex; gap: 28px; list-style: none; margin: 0; padding: 0; }
 .nav a { color: var(--on-blue); text-decoration: none; font-weight: 500; }
 .nav a:hover { color: var(--on-blue); text-decoration: underline; text-decoration-color: var(--amber); text-decoration-thickness: 2px; }
 
 /* ---------- Apresentação ---------- */
-.hero { background: var(--blue); color: var(--on-blue); padding: 40px 0 104px; overflow: hidden; }
+.hero { background: var(--paper); color: var(--on-blue); padding: 40px 0 104px; overflow: hidden; }
 .hero-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 56px; align-items: center; }
 
 .kicker {
@@ -101,7 +102,7 @@ code { font-family: var(--mono); font-size: .88em; background: var(--blue-soft);
   display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px;
   border-radius: 6px; font-weight: 700; text-decoration: none; border: 2px solid var(--on-blue);
 }
-.btn-solid { background: var(--on-blue); color: var(--blue-deep); }
+.btn-solid { background: var(--brand); border-color: var(--brand); color: #fff; }
 .btn-solid:hover { background: var(--amber); border-color: var(--amber); color: var(--ink); }
 .btn-line { color: var(--on-blue); }
 .btn-line:hover { background: rgba(255, 255, 255, .1); color: var(--on-blue); }
@@ -112,14 +113,14 @@ code { font-family: var(--mono); font-size: .88em; background: var(--blue-soft);
 
 .photo {
   justify-self: end; width: 100%; max-width: 400px; margin: 0;
-  background: var(--card); padding: 12px 12px 0; border-radius: 4px;
+  background: #f4f1ea; padding: 12px 12px 0; border-radius: 4px;
   transform: rotate(2.2deg);
-  box-shadow: 0 30px 60px -24px rgba(6, 14, 48, .7);
+  box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .8);
 }
 .photo img { width: 100%; border-radius: 2px; }
 .photo figcaption {
   display: flex; align-items: center; gap: 8px; padding: 12px 4px 14px;
-  color: var(--ink); font-size: .9rem; font-weight: 600;
+  color: #121a33; font-size: .9rem; font-weight: 600;
 }
 .photo figcaption::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--amber); }
 
@@ -133,7 +134,7 @@ code { font-family: var(--mono); font-size: .88em; background: var(--blue-soft);
 .route-plane { fill: var(--amber); }
 
 /* ---------- Faixa de resumo ---------- */
-.facts { background: var(--blue-deep); color: var(--on-blue); }
+.facts { background: var(--card); color: var(--ink); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .facts-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; list-style: none; margin: 0 auto; padding-top: 20px; padding-bottom: 20px; font-weight: 500; }
 .facts-list span {
   display: block; font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--amber);
@@ -146,7 +147,7 @@ code { font-family: var(--mono); font-size: .88em; background: var(--blue-soft);
 
 .section-head {
   display: grid; grid-template-columns: auto minmax(0, 30em); justify-content: space-between; align-items: end; gap: 24px 48px;
-  padding-bottom: 28px; margin-bottom: 48px; border-bottom: 3px solid var(--ink);
+  padding-bottom: 28px; margin-bottom: 48px; border-bottom: 2px solid var(--line);
 }
 .section-head p { margin: 0; color: var(--ink-soft); }
 
@@ -157,7 +158,7 @@ code { font-family: var(--mono); font-size: .88em; background: var(--blue-soft);
   background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
   overflow: hidden; transition: border-color .2s, transform .2s;
 }
-.card:hover { border-color: var(--blue); }
+.card:hover { border-color: #3b4c7e; }
 @media (prefers-reduced-motion: no-preference) { .card:hover { transform: translateY(-3px); } }
 .card-body { display: flex; flex-direction: column; flex: 1; padding: 24px; }
 .card h3 { font-size: 1.35rem; margin: 6px 0 12px; }
@@ -186,7 +187,7 @@ code { font-family: var(--mono); font-size: .88em; background: var(--blue-soft);
   display: inline-block; font-size: .82rem; line-height: 1.3; padding: 4px 10px; border-radius: 4px;
   background: var(--blue-soft); border: 1px solid transparent; color: var(--blue-deep); font-weight: 500;
 }
-.chips li.study, .chip-study { background: transparent; border: 1px dashed #9a927f; color: var(--ink-soft); }
+.chips li.study, .chip-study { background: transparent; border: 1px dashed #5d6a8c; color: var(--ink-soft); }
 .about-skills .chips li:not(.study), .skills-key .chip:not(.chip-study) { background: var(--card); border-color: var(--line); color: var(--ink); }
 
 .others-more { margin: 28px 0 0; color: var(--ink-soft); }
@@ -201,7 +202,7 @@ code { font-family: var(--mono); font-size: .88em; background: var(--blue-soft);
 .about-skills h3 { font-size: 1.4rem; margin-bottom: 14px; }
 .skills-key { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
 .skills { margin: 0; }
-.skills > div { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 6px 16px; padding: 14px 0; border-top: 1px solid #ece6da; }
+.skills > div { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 6px 16px; padding: 14px 0; border-top: 1px solid var(--line); }
 .skills dt { font-weight: 700; font-size: .95rem; padding-top: 4px; }
 .skills dd { margin: 0; }
 .skills .chips { margin: 0; }
@@ -225,7 +226,7 @@ code { font-family: var(--mono); font-size: .88em; background: var(--blue-soft);
 .certs-box { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 32px; }
 .certs-box h3 { font-size: 1.4rem; margin-bottom: 12px; }
 .certs { list-style: none; margin: 0; padding: 0; }
-.certs li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 16px; align-items: center; padding: 12px 0; border-top: 1px solid #ece6da; }
+.certs li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 16px; align-items: center; padding: 12px 0; border-top: 1px solid var(--line); }
 .certs li:first-child { border-top: 0; }
 .certs span { font-weight: 600; font-size: .97rem; line-height: 1.35; }
 .certs small { grid-column: 1; color: var(--ink-soft); font-size: .86rem; }
@@ -233,12 +234,12 @@ code { font-family: var(--mono); font-size: .88em; background: var(--blue-soft);
   grid-column: 2; grid-row: 1 / 3; font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-decoration: none;
   padding: 6px 10px; border: 1.5px solid var(--blue); border-radius: 4px;
 }
-.certs a:hover { background: var(--blue); color: #fff; }
+.certs a:hover { background: var(--blue); color: var(--paper); }
 
 /* ---------- Contato ---------- */
-.contact { background: var(--blue); color: var(--on-blue); padding: 104px 0; }
+.contact { background: var(--brand); color: var(--on-blue); padding: 104px 0; }
 .contact h2 { font-size: clamp(2.6rem, 8vw, 5.4rem); margin-bottom: 24px; }
-.contact-text { max-width: 36em; color: var(--on-blue-soft); font-size: 1.1rem; }
+.contact-text { max-width: 36em; color: var(--on-blue); font-size: 1.1rem; }
 .contact-email { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; margin: 36px 0 32px; }
 .contact-email a {
   color: var(--on-blue); font-size: clamp(1.35rem, 4.6vw, 2.7rem); font-weight: 800; font-stretch: 110%;
@@ -251,13 +252,13 @@ code { font-family: var(--mono); font-size: .88em; background: var(--blue-soft);
   min-height: 42px; padding: 0 18px; border-radius: 6px;
   background: transparent; color: var(--on-blue); border: 2px solid var(--on-blue);
 }
-.copy:hover { background: var(--on-blue); color: var(--blue); }
+.copy:hover { background: var(--on-blue); color: var(--brand); }
 .contact-links { display: flex; flex-wrap: wrap; gap: 10px 28px; list-style: none; margin: 0; padding: 0; }
 .contact-links a { color: var(--on-blue); font-weight: 600; text-decoration-color: rgba(247, 245, 239, .45); }
 .contact-links a:hover { color: #fff; text-decoration-color: var(--amber); }
 
 /* ---------- Rodapé ---------- */
-.foot { background: var(--navy); color: var(--on-blue-soft); font-size: .9rem; }
+.foot { background: var(--navy); color: var(--ink-soft); font-size: .9rem; }
 .foot-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-top: 22px; padding-bottom: 22px; }
 .foot p { margin: 0; }
 .foot a { color: var(--on-blue); }
