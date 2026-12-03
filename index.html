@@ -6,8 +6,8 @@
   <title>Álvaro Pires · Desenvolvedor de software</title>
   <meta name="description" content="Álvaro Pires, desenvolvedor de software em início de carreira em Nova Lima (MG). Técnico em Informática pelo COTEMIG. Projetos em Python, Flask, SQL e integração com IA." />
   <meta name="author" content="Álvaro Pires de Souza" />
-  <meta name="theme-color" content="#161412" />
-  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#2347c8" />
+  <meta name="color-scheme" content="light" />
   <link rel="canonical" href="https://alvaro3105.github.io/Portfolio/" />
   <link rel="icon" type="image/png" href="assets/images/favicon.png" />
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
@@ -35,6 +35,7 @@
     "alternateName": "Álvaro Pires",
     "jobTitle": "Desenvolvedor de software",
     "url": "https://alvaro3105.github.io/Portfolio/",
+    "image": "https://alvaro3105.github.io/Portfolio/assets/images/alvaro-devfest.webp",
     "address": { "@type": "PostalAddress", "addressLocality": "Nova Lima", "addressRegion": "MG", "addressCountry": "BR" },
     "alumniOf": { "@type": "EducationalOrganization", "name": "COTEMIG" },
     "sameAs": ["https://github.com/Alvaro3105", "https://www.linkedin.com/in/alvaro-pires-de-souza/"]
@@ -43,17 +44,17 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" />
-  <link rel="stylesheet" href="assets/css/style.css?v=5" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" />
+  <link rel="stylesheet" href="assets/css/style.css?v=6" />
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="top-name" href="#inicio">Álvaro Pires</a>
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="mark" href="#inicio" aria-label="Álvaro Pires, voltar ao início">ÁP</a>
       <nav aria-label="Seções">
-        <ul class="top-nav">
+        <ul class="nav">
           <li><a href="#projetos">Projetos</a></li>
           <li><a href="#sobre">Sobre</a></li>
           <li><a href="#formacao">Formação</a></li>
@@ -66,18 +67,41 @@
   <main id="conteudo">
 
     <!-- Apresentação -->
-    <section class="intro wrap" id="inicio" aria-labelledby="intro-title">
-      <div class="intro-head">
-        <img class="intro-photo" src="assets/images/retrato.webp" width="417" height="500"
-             alt="Foto de Álvaro Pires, de camisa polo branca, sorrindo" />
-        <div>
-          <h1 id="intro-title">Álvaro Pires</h1>
-          <p class="intro-role">Desenvolvedor de software em início de carreira<br />Nova Lima, MG</p>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="kicker">Desenvolvedor de software · Nova Lima, MG</p>
+          <h1 id="hero-title">Álvaro<br />Pires</h1>
+          <p class="hero-lead">
+            Terminei o técnico em Informática no COTEMIG em 2026 e quero começar
+            no desenvolvimento, de preferência no backend. Programo principalmente em Python,
+            com Flask e bancos de dados SQL.
+          </p>
+          <p class="hero-lead">
+            Meu projeto principal é o <a href="#explainer">ExplAIner</a>, uma plataforma de estudos
+            em que a IA cria as questões que o aluno responde. Estou procurando estágio ou uma primeira vaga.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#projetos">Ver projetos</a>
+            <a class="btn btn-line" href="#contato">Falar comigo</a>
+          </div>
+          <ul class="hero-links">
+            <li><a href="https://github.com/Alvaro3105" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/alvaro-pires-de-souza/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="assets/docs/Curriculo_Alvaro_Pires_de_Souza.pdf" target="_blank" rel="noopener">Currículo (PDF)</a></li>
+          </ul>
         </div>
+
+        <figure class="photo">
+          <img src="assets/images/alvaro-devfest.webp" width="576" height="720" fetchpriority="high"
+               alt="Álvaro, de óculos e camisa polo, com crachá, em frente ao painel do DevFest Belo Horizonte" />
+          <figcaption>DevFest Belo Horizonte</figcaption>
+        </figure>
+
         <!-- Rota de voo: um aceno ao meu interesse por aviação -->
         <svg class="route" viewBox="-12 -92 316 104" aria-hidden="true" focusable="false">
           <path id="rota" class="route-path" d="M0 0 C 70 -6, 150 -40, 210 -62 S 280 -82, 296 -80" />
-          <circle class="route-dot" cx="0" cy="0" r="3" />
+          <circle class="route-dot" cx="0" cy="0" r="3.5" />
           <g class="route-plane">
             <path transform="scale(1.35)" d="M8 0 L-4 -1.6 L-8 -6.5 L-10 -6.5 L-7.5 -1.4 L-11 -1 L-13 -3.4 L-14.5 -3.4 L-13.5 0 L-14.5 3.4 L-13 3.4 L-11 1 L-7.5 1.4 L-10 6.5 L-8 6.5 L-4 1.6 Z" />
             <animateMotion id="voo" dur="2.6s" begin="indefinite" fill="freeze" rotate="auto"
@@ -87,215 +111,244 @@
           </g>
         </svg>
       </div>
-
-      <div class="intro-text">
-        <p>
-          Terminei o curso técnico em Informática no COTEMIG em 2026 e quero começar minha carreira
-          em desenvolvimento de software, de preferência no backend. Hoje programo principalmente
-          em Python, com Flask e bancos de dados SQL.
-        </p>
-        <p>
-          Meu projeto principal é o <a href="#explainer">ExplAIner</a>, uma plataforma de estudos que
-          fizemos em equipe na escola, em que a inteligência artificial cria as questões que o aluno responde.
-          Estou procurando estágio ou uma primeira vaga na área.
-        </p>
-      </div>
-
-      <div class="intro-actions">
-        <a class="button" href="#projetos">Ver projetos</a>
-        <a class="button button-quiet" href="#contato">Falar comigo</a>
-        <span class="intro-links">
-          <a href="https://github.com/Alvaro3105" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://www.linkedin.com/in/alvaro-pires-de-souza/" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="assets/docs/Curriculo_Alvaro_Pires_de_Souza.pdf" target="_blank" rel="noopener">Currículo (PDF)</a>
-        </span>
-      </div>
     </section>
 
+    <!-- Faixa de resumo -->
+    <div class="facts">
+      <ul class="wrap facts-list">
+        <li><span>Formação</span> Técnico em Informática, COTEMIG (2026)</li>
+        <li><span>Foco</span> Backend com Python e Flask</li>
+        <li><span>Procurando</span> Estágio ou primeira vaga</li>
+      </ul>
+    </div>
+
     <!-- Projetos -->
-    <section class="block" id="projetos" aria-labelledby="projetos-title">
+    <section class="section" id="projetos" aria-labelledby="projetos-title">
       <div class="wrap">
-        <h2 id="projetos-title">Projetos</h2>
-        <p class="block-lead">
-          Todos foram feitos durante o curso técnico. Em cada um explico o que o projeto faz,
-          qual problema tenta resolver e o que foi feito por mim.
-        </p>
-      </div>
-
-      <!-- ExplAIner -->
-      <article class="project" id="explainer" aria-labelledby="explainer-title">
-        <div class="wrap">
-          <h3 id="explainer-title">ExplAIner</h3>
-          <p class="project-meta">Projeto escolar em equipe, 2026 · Python, Flask, SQLAlchemy, API do Google Gemini</p>
-          <p class="project-summary">
-            Plataforma de estudos para o Ensino Médio. O aluno escolhe a matéria, o tema e a dificuldade,
-            e a IA cria questões de múltipla escolha na hora. Cada resposta vem corrigida e explicada,
-            vale pontos e faz o aluno avançar de fase. Tem ranking e contagem de dias seguidos de estudo.
-          </p>
-        </div>
-
-        <div class="shots">
-          <figure class="shot shot-main">
-            <img src="assets/images/projetos/explainer-montagem.webp" width="1600" height="1000" loading="lazy" decoding="async"
-                 alt="Tela inicial do aluno no ExplAIner, com a escolha de matéria, tema, número de questões e dificuldade, e o mapa de fases ao lado" />
-            <figcaption>Tela inicial do aluno: escolha de matéria, tema, quantidade de questões e dificuldade.</figcaption>
-          </figure>
-          <figure class="shot">
-            <img src="assets/images/projetos/explainer-acerto.webp" width="1200" height="925" loading="lazy" decoding="async"
-                 alt="Questão respondida no ExplAIner, com a alternativa certa em verde e a explicação embaixo" />
-            <figcaption>Resposta corrigida com explicação.</figcaption>
-          </figure>
-          <figure class="shot">
-            <img src="assets/images/projetos/explainer-mapa.webp" width="1600" height="1000" loading="lazy" decoding="async"
-                 alt="Mapa de uma fase no ExplAIner, com questões certas, uma errada e a próxima liberada" />
-            <figcaption>Mapa da fase.</figcaption>
-          </figure>
-          <figure class="shot">
-            <img src="assets/images/projetos/explainer-ranking.webp" width="1600" height="1000" loading="lazy" decoding="async"
-                 alt="Ranking do ExplAIner com posição, dias seguidos, tempo ativo e pontos" />
-            <figcaption>Ranking.</figcaption>
-          </figure>
-        </div>
-
-        <div class="wrap project-text">
-          <h4>Por que fizemos</h4>
+        <header class="section-head">
+          <h2 id="projetos-title">Projetos</h2>
           <p>
-            Estudar com listas prontas de exercícios cansa, e quase sempre o aluno só descobre por que errou
-            muito depois. A ideia foi ter sessões curtas, com questões diferentes a cada vez e a explicação
-            logo depois da resposta.
+            Todos foram feitos durante o curso técnico. Em cada um explico o que o projeto faz,
+            qual problema tenta resolver e o que foi feito por mim.
           </p>
+        </header>
 
-          <h4>O que a plataforma faz</h4>
-          <ul>
-            <li>Gera questões com o Google Gemini. Se ele falhar, tenta a OpenAI e depois um banco de questões local.</li>
-            <li>Descarta questões geradas com problema: incompletas, repetidas ou com explicação que contradiz o gabarito.</li>
-            <li>Busca em um catálogo com 14 matérias, 301 temas e 1.075 subtemas, aceitando texto sem acento e sinônimos.</li>
-            <li>Pontua conforme a dificuldade e só libera a próxima fase com pelo menos 60% de acertos.</li>
-            <li>Guarda as senhas como hash e limita tentativas de login e o uso da IA por aluno.</li>
-          </ul>
+        <!-- ExplAIner -->
+        <article class="project project-main" id="explainer" aria-labelledby="explainer-title">
+          <div class="project-top">
+            <div>
+              <p class="tag">Projeto principal</p>
+              <h3 id="explainer-title">ExplAIner</h3>
+              <p class="project-meta">Projeto escolar em equipe, 2026</p>
+            </div>
+            <p class="project-summary">
+              Plataforma de estudos para o Ensino Médio. O aluno escolhe a matéria, o tema e a dificuldade,
+              e a IA cria questões de múltipla escolha na hora. Cada resposta vem corrigida e explicada,
+              vale pontos e faz o aluno avançar de fase. Tem ranking e contagem de dias seguidos de estudo.
+            </p>
+          </div>
 
-          <h4>O que eu fiz</h4>
-          <p>
-            O grupo tinha seis pessoas. O repositório está na minha conta e a maior parte dos commits é minha.
-            Pelo histórico, as partes que ficaram comigo foram:
-          </p>
-          <ul>
-            <li>a integração com a API do Gemini e os testes dessa parte;</li>
-            <li>a validação das questões geradas, os limites de uso e outras proteções de segurança;</li>
-            <li>o catálogo com busca e o ranking;</li>
-            <li>testes de navegador da jornada do aluno, com Playwright;</li>
-            <li>a preparação para rodar com PostgreSQL e publicar no Render;</li>
-            <li>um minijogo escondido na logo e a documentação (README, casos de uso e diagramas).</li>
-          </ul>
+          <div class="gallery">
+            <figure class="shot shot-big">
+              <img src="assets/images/projetos/explainer-montagem.webp" width="1600" height="1000" loading="lazy" decoding="async"
+                   alt="Tela inicial do aluno no ExplAIner, com a escolha de matéria, tema, número de questões e dificuldade, e o mapa de fases ao lado" />
+              <figcaption>Tela inicial: matéria, tema, quantidade de questões e dificuldade.</figcaption>
+            </figure>
+            <figure class="shot">
+              <img src="assets/images/projetos/explainer-acerto.webp" width="1200" height="925" loading="lazy" decoding="async"
+                   alt="Questão respondida no ExplAIner, com a alternativa certa em verde e a explicação embaixo" />
+              <figcaption>Resposta corrigida com explicação.</figcaption>
+            </figure>
+            <figure class="shot">
+              <img src="assets/images/projetos/explainer-mapa.webp" width="1600" height="1000" loading="lazy" decoding="async"
+                   alt="Mapa de uma fase no ExplAIner, com questões certas, uma errada e a próxima liberada" />
+              <figcaption>Mapa da fase.</figcaption>
+            </figure>
+            <figure class="shot">
+              <img src="assets/images/projetos/explainer-ranking.webp" width="1600" height="1000" loading="lazy" decoding="async"
+                   alt="Ranking do ExplAIner com posição, dias seguidos, tempo ativo e pontos" />
+              <figcaption>Ranking.</figcaption>
+            </figure>
+          </div>
 
-          <p class="project-tech"><span>Tecnologias:</span> Python, Flask, SQLAlchemy, SQLite e MySQL, API do Google Gemini, JavaScript, HTML e CSS, pytest e Playwright.</p>
-          <p class="project-links">
-            <a href="https://github.com/Alvaro3105/Explainer" target="_blank" rel="noopener">Código no GitHub</a>
-            <a href="https://alvaro3105.github.io/ExplainerCMI/" target="_blank" rel="noopener">Página de apresentação</a>
-          </p>
-        </div>
-      </article>
+          <div class="project-cols">
+            <div class="col">
+              <h4>Por que fizemos</h4>
+              <p>
+                Estudar com listas prontas de exercícios cansa, e quase sempre o aluno só descobre por que errou
+                muito depois. A ideia foi ter sessões curtas, com questões diferentes a cada vez e a explicação
+                logo depois da resposta.
+              </p>
+              <h4>Tecnologias</h4>
+              <ul class="chips">
+                <li>Python</li><li>Flask</li><li>SQLAlchemy</li><li>SQLite</li><li>MySQL</li>
+                <li>API do Google Gemini</li><li>JavaScript</li><li>HTML e CSS</li><li>pytest</li><li>Playwright</li>
+              </ul>
+              <p class="project-links">
+                <a class="arrow" href="https://github.com/Alvaro3105/Explainer" target="_blank" rel="noopener">Código no GitHub</a>
+                <a class="arrow" href="https://alvaro3105.github.io/ExplainerCMI/" target="_blank" rel="noopener">Página de apresentação</a>
+              </p>
+            </div>
 
-      <!-- Helpdesk -->
-      <article class="project" id="helpdesk" aria-labelledby="helpdesk-title">
-        <div class="wrap project-text">
-          <h3 id="helpdesk-title">Helpdesk API</h3>
-          <p class="project-meta">Projeto escolar, 2026 · Python, Flask, SQLAlchemy, SQLite</p>
-          <p class="project-summary">
-            Uma API REST para registrar chamados de suporte e acompanhar o atendimento. Fiz para praticar
-            a separação de um backend em camadas: as rotas ficam nos controllers, as regras nos services
-            e o acesso ao banco nos repositories.
-          </p>
-          <p>
-            A parte de que mais gosto é a regra de status. Um chamado só anda para a frente, de
-            <em>Aberto</em> para <em>Em atendimento</em> e depois para <em>Encerrado</em>, sem pular etapas.
-            Também existe um limite de cinco chamados de prioridade alta abertos por usuário.
-            Esse é o trecho que cuida das transições:
-          </p>
+            <div class="col">
+              <h4>O que a plataforma faz</h4>
+              <ul class="list">
+                <li>Gera questões com o Google Gemini. Se ele falhar, tenta a OpenAI e depois um banco de questões local.</li>
+                <li>Descarta questões geradas com problema: incompletas, repetidas ou com explicação que contradiz o gabarito.</li>
+                <li>Busca em um catálogo com 14 matérias, 301 temas e 1.075 subtemas, aceitando texto sem acento e sinônimos.</li>
+                <li>Pontua conforme a dificuldade e só libera a próxima fase com pelo menos 60% de acertos.</li>
+                <li>Guarda as senhas como hash e limita tentativas de login e o uso da IA por aluno.</li>
+              </ul>
+            </div>
+
+            <div class="col col-mine">
+              <h4>O que eu fiz</h4>
+              <p>
+                O grupo tinha seis pessoas. O repositório está na minha conta e a maior parte dos commits é minha.
+                Pelo histórico, as partes que ficaram comigo foram:
+              </p>
+              <ul class="list">
+                <li>a integração com a API do Gemini e os testes dessa parte;</li>
+                <li>a validação das questões geradas, os limites de uso e outras proteções de segurança;</li>
+                <li>o catálogo com busca e o ranking;</li>
+                <li>testes de navegador da jornada do aluno, com Playwright;</li>
+                <li>a preparação para rodar com PostgreSQL e publicar no Render;</li>
+                <li>um minijogo escondido na logo e a documentação (README, casos de uso e diagramas).</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- Helpdesk -->
+        <article class="project project-split project-code" id="helpdesk" aria-labelledby="helpdesk-title">
+          <div class="split-text">
+            <h3 id="helpdesk-title">Helpdesk API</h3>
+            <p class="project-meta">Projeto escolar, 2026</p>
+            <p class="project-summary">
+              Uma API REST para registrar chamados de suporte e acompanhar o atendimento. Fiz para praticar
+              a separação de um backend em camadas: as rotas ficam nos controllers, as regras nos services
+              e o acesso ao banco nos repositories.
+            </p>
+            <ul class="chips">
+              <li>Python</li><li>Flask</li><li>SQLAlchemy</li><li>SQLite</li><li>unittest</li>
+            </ul>
+            <p class="project-links">
+              <a class="arrow" href="https://github.com/Alvaro3105/Helpdesk" target="_blank" rel="noopener">Código no GitHub</a>
+            </p>
+          </div>
+
+          <div class="split-side">
+            <p>
+              A API tem cadastro de usuários e chamados, filtros de chamados abertos e de
+              prioridade alta, estatísticas gerais e testes automatizados com <code>unittest</code>.
+            </p>
+            <p>
+              A parte de que mais gosto é a regra de status. Um chamado só anda para a frente, de
+              <em>Aberto</em> para <em>Em atendimento</em> e depois para <em>Encerrado</em>, sem pular etapas.
+              Também existe um limite de cinco chamados de prioridade alta abertos por usuário.
+              Este é o trecho que cuida das transições:
+            </p>
+          </div>
+
           <figure class="code">
             <figcaption>services/chamado_service.py</figcaption>
-<pre><code>TRANSICOES_PERMITIDAS = {
-    "Aberto": ["Em atendimento"],
-    "Em atendimento": ["Encerrado"],
-    "Encerrado": [],
+<pre><code><span class="k">TRANSICOES_PERMITIDAS</span> = {
+    <span class="s">"Aberto"</span>: [<span class="s">"Em atendimento"</span>],
+    <span class="s">"Em atendimento"</span>: [<span class="s">"Encerrado"</span>],
+    <span class="s">"Encerrado"</span>: [],
 }
 
-def _validar_transicao(status_atual, novo_status):
-    if novo_status not in TRANSICOES_PERMITIDAS.get(status_atual, []):
-        raise ValueError(
-            f"Transição de status inválida: {status_atual} -> {novo_status}"
+<span class="d">def</span> <span class="f">_validar_transicao</span>(status_atual, novo_status):
+    <span class="d">if</span> novo_status <span class="d">not in</span> TRANSICOES_PERMITIDAS.get(status_atual, []):
+        <span class="d">raise</span> ValueError(
+            <span class="s">f"Transição de status inválida: {status_atual} -> {novo_status}"</span>
         )</code></pre>
           </figure>
-          <p>
-            Além disso, a API tem cadastro de usuários e chamados, filtros de chamados abertos e de
-            prioridade alta, estatísticas gerais e testes automatizados com <code>unittest</code>.
-          </p>
-          <p class="project-links">
-            <a href="https://github.com/Alvaro3105/Helpdesk" target="_blank" rel="noopener">Código no GitHub</a>
-          </p>
-        </div>
-      </article>
+        </article>
 
-      <!-- IBGE -->
-      <article class="project" id="ibge" aria-labelledby="ibge-title">
-        <div class="wrap project-text">
-          <h3 id="ibge-title">Tempo de deslocamento no Censo 2022</h3>
-          <p class="project-meta">Trabalho em grupo de análise de dados, 2026 · Python, pandas, Plotly, Streamlit</p>
-          <p class="project-summary">
-            No trabalho “Números que Falam”, cada integrante respondeu a uma pergunta com dados públicos.
-            A minha parte foi o tempo que as pessoas levam para chegar ao trabalho, por meio de transporte e por cor ou raça.
-          </p>
-          <p>
-            Busquei os dados na API do IBGE (SIDRA), tratei as tabelas com pandas e montei um painel em Streamlit.
-            Como o Censo informa o tempo em faixas (até 5 minutos, de 6 a 15, e assim por diante), calculei a
-            mediana pela fórmula de dados agrupados. Por isso os valores abaixo são estimativas.
-          </p>
+        <!-- IBGE -->
+        <article class="project project-split" id="ibge" aria-labelledby="ibge-title">
+          <div class="split-text">
+            <h3 id="ibge-title">Tempo de deslocamento no Censo 2022</h3>
+            <p class="project-meta">Trabalho em grupo de análise de dados, 2026</p>
+            <p class="project-summary">
+              No trabalho “Números que Falam”, cada integrante respondeu a uma pergunta com dados públicos.
+              A minha parte foi o tempo que as pessoas levam para chegar ao trabalho, por meio de transporte e por cor ou raça.
+            </p>
+            <p>
+              Busquei os dados na API do IBGE (SIDRA), tratei as tabelas com pandas e montei um painel em Streamlit.
+              Como o Censo informa o tempo em faixas (até 5 minutos, de 6 a 15, e assim por diante), calculei a
+              mediana pela fórmula de dados agrupados. Por isso os valores ao lado são estimativas.
+            </p>
+            <p>
+              O resultado que mais chamou atenção: em todos os meios de transporte, pessoas pretas levam mais tempo.
+              No trem ou metrô, a diferença passa de 14 minutos.
+            </p>
+            <ul class="chips">
+              <li>Python</li><li>pandas</li><li>Plotly</li><li>Streamlit</li><li>API do IBGE</li>
+            </ul>
+            <p class="project-links">
+              <a class="arrow" href="https://github.com/Alvaro3105/Entrega-individual-python" target="_blank" rel="noopener">Código no GitHub</a>
+            </p>
+          </div>
 
-          <div class="table-wrap">
-            <table>
-              <caption>Mediana estimada do tempo até o trabalho, em minutos</caption>
+          <figure class="chart">
+            <figcaption>
+              <strong>Mediana estimada do tempo até o trabalho</strong>
+              <span>Em minutos, por meio de transporte</span>
+            </figcaption>
+            <ul class="legend" aria-hidden="true">
+              <li><i class="sw sw-a"></i>Pessoas brancas</li>
+              <li><i class="sw sw-b"></i>Pessoas pretas</li>
+            </ul>
+            <table class="bars">
+              <caption class="sr-only">Mediana estimada do tempo até o trabalho, em minutos</caption>
               <thead>
-                <tr><th scope="col">Meio de transporte</th><th scope="col">Pessoas brancas</th><th scope="col">Pessoas pretas</th></tr>
+                <tr><th class="sr-only" scope="col">Meio de transporte</th><th class="sr-only" scope="col">Pessoas brancas</th><th class="sr-only" scope="col">Pessoas pretas</th></tr>
               </thead>
               <tbody>
-                <tr><th scope="row">A pé</th><td>10,6</td><td>14,0</td></tr>
-                <tr><th scope="row">Automóvel</th><td>17,8</td><td>22,2</td></tr>
-                <tr><th scope="row">Ônibus</th><td>43,3</td><td>48,1</td></tr>
-                <tr><th scope="row">BRT</th><td>59,9</td><td>68,5</td></tr>
-                <tr><th scope="row">Trem ou metrô</th><td>57,5</td><td>71,7</td></tr>
+                <tr><th scope="row">A pé</th><td style="--v:10.6"><span>10,6</span></td><td style="--v:14.0"><span>14,0</span></td></tr>
+                <tr><th scope="row">Automóvel</th><td style="--v:17.8"><span>17,8</span></td><td style="--v:22.2"><span>22,2</span></td></tr>
+                <tr><th scope="row">Ônibus</th><td style="--v:43.3"><span>43,3</span></td><td style="--v:48.1"><span>48,1</span></td></tr>
+                <tr><th scope="row">BRT</th><td style="--v:59.9"><span>59,9</span></td><td style="--v:68.5"><span>68,5</span></td></tr>
+                <tr><th scope="row">Trem ou metrô</th><td style="--v:57.5"><span>57,5</span></td><td style="--v:71.7"><span>71,7</span></td></tr>
               </tbody>
             </table>
-          </div>
-          <p class="table-note">Fonte: IBGE, Censo Demográfico 2022, tabela SIDRA 10330.</p>
+            <p class="chart-note">Fonte: IBGE, Censo Demográfico 2022, tabela SIDRA 10330.</p>
+          </figure>
+        </article>
 
-          <p>
-            O resultado que mais chamou atenção: em todos os meios de transporte, pessoas pretas levam mais tempo.
-            No trem ou metrô, a diferença passa de 14 minutos.
-          </p>
-          <p class="project-links">
-            <a href="https://github.com/Alvaro3105/Entrega-individual-python" target="_blank" rel="noopener">Código no GitHub</a>
-          </p>
+        <!-- Outros -->
+        <div class="others">
+          <h3>Outros trabalhos do curso</h3>
+          <ul class="others-grid">
+            <li>
+              <a href="https://github.com/Alvaro3105/CRUD-em-PHP-PDO" target="_blank" rel="noopener">CRUD de veículos</a>
+              <p>PHP e MySQL, com consultas parametrizadas e validação no servidor.</p>
+            </li>
+            <li>
+              <a href="https://github.com/Alvaro3105/Atividade_seguranca_TPA" target="_blank" rel="noopener">Segurança em Laravel</a>
+              <p>Login, middleware e rotas protegidas.</p>
+            </li>
+            <li>
+              <a href="https://github.com/Alvaro3105/Analise_de_dados" target="_blank" rel="noopener">Análise de transações</a>
+              <p>pandas e Matplotlib, procurando possíveis anomalias em dados simulados.</p>
+            </li>
+            <li>
+              <a href="https://github.com/Alvaro3105/projeto-final-crud-varejo" target="_blank" rel="noopener">Cadastro de clientes e fornecedores</a>
+              <p>Programa desktop em C# com Windows Forms.</p>
+            </li>
+          </ul>
+          <p class="others-more">O resto está no <a href="https://github.com/Alvaro3105?tab=repositories" target="_blank" rel="noopener">meu GitHub</a>.</p>
         </div>
-      </article>
-
-      <!-- Outros -->
-      <div class="wrap others">
-        <h3>Outros trabalhos do curso</h3>
-        <ul>
-          <li><a href="https://github.com/Alvaro3105/CRUD-em-PHP-PDO" target="_blank" rel="noopener">CRUD de veículos</a>, em PHP e MySQL, com consultas parametrizadas e validação no servidor.</li>
-          <li><a href="https://github.com/Alvaro3105/Atividade_seguranca_TPA" target="_blank" rel="noopener">Segurança em Laravel</a>, com login, middleware e rotas protegidas.</li>
-          <li><a href="https://github.com/Alvaro3105/Analise_de_dados" target="_blank" rel="noopener">Análise de transações</a>, com pandas e Matplotlib, procurando possíveis anomalias em dados simulados.</li>
-          <li><a href="https://github.com/Alvaro3105/projeto-final-crud-varejo" target="_blank" rel="noopener">Cadastro de clientes e fornecedores</a>, um programa desktop em C# com Windows Forms.</li>
-        </ul>
-        <p>O resto está no <a href="https://github.com/Alvaro3105?tab=repositories" target="_blank" rel="noopener">meu GitHub</a>.</p>
       </div>
     </section>
 
     <!-- Sobre -->
-    <section class="block" id="sobre" aria-labelledby="sobre-title">
-      <div class="wrap">
-        <h2 id="sobre-title">Sobre mim</h2>
-        <div class="prose">
+    <section class="section section-alt" id="sobre" aria-labelledby="sobre-title">
+      <div class="wrap about">
+        <div class="about-text">
+          <h2 id="sobre-title">Sobre mim</h2>
           <p>
             Comecei a programar no técnico do COTEMIG. O que mais me interessa é entender como um sistema
             funciona por dentro: como uma requisição passa pelas camadas de uma API, como os dados ficam
@@ -309,65 +362,71 @@ def _validar_transicao(status_atual, novo_status):
           <p>
             Além de backend, tenho interesse em engenharia de software, engenharia de dados,
             inteligência artificial e machine learning, e segurança cibernética. Quero entrar numa equipe
-            onde eu possa aprender com pessoas mais experientes. Fora do computador, sou fã de aviação. É por isso que tem um aviãozinho lá no topo da página.
+            onde eu possa aprender com pessoas mais experientes.
+          </p>
+          <p class="plane-note">
+            Fora do computador, sou fã de aviação. É por isso que tem um aviãozinho lá no topo da página.
           </p>
         </div>
 
-        <h3 class="sub">O que eu sei usar</h3>
-        <p class="sub-lead">
-          Separei o que já usei em projeto do que só estudei no curso, para ficar claro onde tenho mais prática.
-        </p>
-        <dl class="skills">
-          <div><dt>Linguagens</dt><dd>Python, JavaScript, SQL, PHP, C#<span class="study">Só no curso: Java</span></dd></div>
-          <div><dt>Web</dt><dd>HTML, CSS, JavaScript no navegador, layout responsivo, Laravel com Blade</dd></div>
-          <div><dt>Backend</dt><dd>Flask, APIs REST, SQLAlchemy, arquitetura em camadas, login e sessões, integração com APIs externas</dd></div>
-          <div><dt>Banco de dados</dt><dd>Modelagem relacional, MySQL, SQLite, views e procedures<span class="study">Só no curso: PostgreSQL</span></dd></div>
-          <div><dt>Dados e IA</dt><dd>pandas, NumPy, Plotly, Matplotlib, Streamlit, API do Google Gemini<span class="study">Estudando: machine learning</span></dd></div>
-          <div><dt>Ferramentas</dt><dd>Git, GitHub, VS Code, pytest, Playwright, Thunder Client<span class="study">Só no curso: Figma</span></dd></div>
-          <div><dt>Infra e segurança</dt><dd>Boas práticas de segurança em aplicações web<span class="study">Só no curso: redes, arquitetura de computadores, hardware, Linux, Cisco Packet Tracer</span></dd></div>
-          <div><dt>Idiomas</dt><dd>Português nativo, inglês básico (estudando)</dd></div>
-        </dl>
+        <div class="about-skills">
+          <h3>O que eu sei usar</h3>
+          <p class="skills-key">
+            <span class="chip">Já usei em projeto</span>
+            <span class="chip chip-study">Só estudei no curso</span>
+          </p>
+          <dl class="skills">
+            <div><dt>Linguagens</dt><dd><ul class="chips"><li>Python</li><li>JavaScript</li><li>SQL</li><li>PHP</li><li>C#</li><li class="study">Java</li></ul></dd></div>
+            <div><dt>Web</dt><dd><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript no navegador</li><li>Layout responsivo</li><li>Laravel com Blade</li></ul></dd></div>
+            <div><dt>Backend</dt><dd><ul class="chips"><li>Flask</li><li>APIs REST</li><li>SQLAlchemy</li><li>Arquitetura em camadas</li><li>Login e sessões</li><li>Integração com APIs externas</li></ul></dd></div>
+            <div><dt>Banco de dados</dt><dd><ul class="chips"><li>Modelagem relacional</li><li>MySQL</li><li>SQLite</li><li>Views e procedures</li><li class="study">PostgreSQL</li></ul></dd></div>
+            <div><dt>Dados e IA</dt><dd><ul class="chips"><li>pandas</li><li>NumPy</li><li>Plotly</li><li>Matplotlib</li><li>Streamlit</li><li>API do Google Gemini</li><li class="study">Machine learning (estudando)</li></ul></dd></div>
+            <div><dt>Ferramentas</dt><dd><ul class="chips"><li>Git</li><li>GitHub</li><li>VS Code</li><li>pytest</li><li>Playwright</li><li>Thunder Client</li><li class="study">Figma</li></ul></dd></div>
+            <div><dt>Infra e segurança</dt><dd><ul class="chips"><li>Segurança em aplicações web</li><li class="study">Redes</li><li class="study">Arquitetura de computadores</li><li class="study">Hardware</li><li class="study">Linux</li><li class="study">Cisco Packet Tracer</li></ul></dd></div>
+            <div><dt>Idiomas</dt><dd><ul class="chips"><li>Português nativo</li><li>Inglês básico (estudando)</li></ul></dd></div>
+          </dl>
+        </div>
       </div>
     </section>
 
     <!-- Formação -->
-    <section class="block" id="formacao" aria-labelledby="formacao-title">
-      <div class="wrap">
-        <h2 id="formacao-title">Formação</h2>
-        <ol class="edu">
-          <li>
-            <span class="edu-year">2024 a 2026</span>
-            <div>
+    <section class="section" id="formacao" aria-labelledby="formacao-title">
+      <div class="wrap edu-grid">
+        <div>
+          <h2 id="formacao-title">Formação</h2>
+          <ol class="timeline">
+            <li>
+              <span class="when">2024 a 2026</span>
               <h3>Ensino Médio Técnico em Informática</h3>
               <p>COTEMIG, Programação de Computadores. Concluído em 2026.</p>
               <p class="muted">Programação, desenvolvimento web, banco de dados e SQL, redes, arquitetura de computadores e segurança da informação.</p>
-            </div>
-          </li>
-          <li>
-            <span class="edu-year">2027</span>
-            <div>
+            </li>
+            <li>
+              <span class="when">2027</span>
               <h3>Engenharia de Software</h3>
               <p>PUC Minas. Início previsto para o primeiro semestre de 2027.</p>
-            </div>
-          </li>
-        </ol>
+            </li>
+          </ol>
+        </div>
 
-        <h3 class="sub">Cursos e certificados</h3>
-        <ul class="certs">
-          <li>Introdução à IA Moderna, Cisco Networking Academy <a href="assets/docs/certificados/cisco-introducao-ia-moderna.pdf" target="_blank" rel="noopener">certificado<span class="sr-only"> de Introdução à IA Moderna (PDF)</span></a></li>
-          <li>Introdução à Cibersegurança, Cisco Networking Academy</li>
-          <li>Fundamentos do Hardware do Computador, Cisco Networking Academy <a href="assets/docs/certificados/cisco-fundamentos-hardware.pdf" target="_blank" rel="noopener">certificado<span class="sr-only"> de Fundamentos do Hardware do Computador (PDF)</span></a></li>
-          <li>Começando com Cisco Packet Tracer, Cisco Networking Academy</li>
-          <li>Conscientização Digital, Cisco Networking Academy <a href="assets/docs/certificados/cisco-conscientizacao-digital.pdf" target="_blank" rel="noopener">certificado<span class="sr-only"> de Conscientização Digital (PDF)</span></a></li>
-          <li>Using Computer and Mobile Devices, Cisco Networking Academy <a href="assets/docs/certificados/cisco-using-computer-mobile-devices.pdf" target="_blank" rel="noopener">certificado<span class="sr-only"> de Using Computer and Mobile Devices (PDF)</span></a></li>
-          <li>Crie um Site Simples com HTML, CSS e JavaScript, Fundação Bradesco, 2026 <a href="assets/docs/certificados/fundacao-bradesco-site-simples.pdf" target="_blank" rel="noopener">certificado<span class="sr-only"> de Crie um Site Simples (PDF)</span></a></li>
-          <li>Coletivo Coca-Cola Jovem, 2026 <a href="assets/docs/certificados/coletivo-coca-cola-jovem.pdf" target="_blank" rel="noopener">certificado<span class="sr-only"> do Coletivo Coca-Cola Jovem (PDF)</span></a></li>
-        </ul>
+        <div class="certs-box">
+          <h3>Cursos e certificados</h3>
+          <ul class="certs">
+            <li><span>Introdução à IA Moderna</span><small>Cisco Networking Academy</small><a href="assets/docs/certificados/cisco-introducao-ia-moderna.pdf" target="_blank" rel="noopener">PDF<span class="sr-only">: certificado de Introdução à IA Moderna</span></a></li>
+            <li><span>Introdução à Cibersegurança</span><small>Cisco Networking Academy</small></li>
+            <li><span>Fundamentos do Hardware do Computador</span><small>Cisco Networking Academy</small><a href="assets/docs/certificados/cisco-fundamentos-hardware.pdf" target="_blank" rel="noopener">PDF<span class="sr-only">: certificado de Fundamentos do Hardware do Computador</span></a></li>
+            <li><span>Começando com Cisco Packet Tracer</span><small>Cisco Networking Academy</small></li>
+            <li><span>Conscientização Digital</span><small>Cisco Networking Academy</small><a href="assets/docs/certificados/cisco-conscientizacao-digital.pdf" target="_blank" rel="noopener">PDF<span class="sr-only">: certificado de Conscientização Digital</span></a></li>
+            <li><span>Using Computer and Mobile Devices</span><small>Cisco Networking Academy</small><a href="assets/docs/certificados/cisco-using-computer-mobile-devices.pdf" target="_blank" rel="noopener">PDF<span class="sr-only">: certificado de Using Computer and Mobile Devices</span></a></li>
+            <li><span>Crie um Site Simples com HTML, CSS e JavaScript</span><small>Fundação Bradesco, 2026</small><a href="assets/docs/certificados/fundacao-bradesco-site-simples.pdf" target="_blank" rel="noopener">PDF<span class="sr-only">: certificado de Crie um Site Simples</span></a></li>
+            <li><span>Coletivo Coca-Cola Jovem</span><small>2026</small><a href="assets/docs/certificados/coletivo-coca-cola-jovem.pdf" target="_blank" rel="noopener">PDF<span class="sr-only">: certificado do Coletivo Coca-Cola Jovem</span></a></li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <!-- Contato -->
-    <section class="block contact" id="contato" aria-labelledby="contato-title">
+    <section class="contact" id="contato" aria-labelledby="contato-title">
       <div class="wrap">
         <h2 id="contato-title">Contato</h2>
         <p class="contact-text">
@@ -379,11 +438,11 @@ def _validar_transicao(status_atual, novo_status):
           <button type="button" class="copy" id="copyEmail" data-email="ap4321316@gmail.com">Copiar</button>
           <span class="sr-only" role="status" aria-live="polite" id="copyStatus"></span>
         </p>
-        <p class="contact-links">
-          <a href="https://www.linkedin.com/in/alvaro-pires-de-souza/" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://github.com/Alvaro3105" target="_blank" rel="noopener">GitHub</a>
-          <a href="assets/docs/Curriculo_Alvaro_Pires_de_Souza.pdf" download="Curriculo_Alvaro_Pires_de_Souza.pdf">Baixar currículo (PDF)</a>
-        </p>
+        <ul class="contact-links">
+          <li><a href="https://www.linkedin.com/in/alvaro-pires-de-souza/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/Alvaro3105" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="assets/docs/Curriculo_Alvaro_Pires_de_Souza.pdf" download="Curriculo_Alvaro_Pires_de_Souza.pdf">Baixar currículo (PDF)</a></li>
+        </ul>
       </div>
     </section>
   </main>
@@ -395,6 +454,6 @@ def _validar_transicao(status_atual, novo_status):
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=5" defer></script>
+  <script src="assets/js/main.js?v=6" defer></script>
 </body>
 </html>
