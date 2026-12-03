@@ -45,7 +45,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" />
-  <link rel="stylesheet" href="assets/css/style.css?v=6" />
+  <link rel="stylesheet" href="assets/css/style.css?v=7" />
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -127,220 +127,107 @@
       <div class="wrap">
         <header class="section-head">
           <h2 id="projetos-title">Projetos</h2>
-          <p>
-            Todos foram feitos durante o curso técnico. Em cada um explico o que o projeto faz,
-            qual problema tenta resolver e o que foi feito por mim.
-          </p>
+          <p>Feitos durante o curso técnico. Um resumo de cada um, com as tecnologias usadas.</p>
         </header>
 
-        <!-- ExplAIner -->
-        <article class="project project-main" id="explainer" aria-labelledby="explainer-title">
-          <div class="project-top">
-            <div>
-              <p class="tag">Projeto principal</p>
+        <div class="cards">
+          <article class="card card-feature" id="explainer" aria-labelledby="explainer-title">
+            <img class="card-img" src="assets/images/projetos/explainer-montagem.webp" width="1600" height="1000" loading="lazy" decoding="async"
+                 alt="Tela inicial do aluno no ExplAIner, com a escolha de matéria, tema e dificuldade, e o mapa de fases ao lado" />
+            <div class="card-body">
+              <p class="card-meta">Em equipe · 2026 · <span class="tag">Principal</span></p>
               <h3 id="explainer-title">ExplAIner</h3>
-              <p class="project-meta">Projeto escolar em equipe, 2026</p>
-            </div>
-            <p class="project-summary">
-              Plataforma de estudos para o Ensino Médio. O aluno escolhe a matéria, o tema e a dificuldade,
-              e a IA cria questões de múltipla escolha na hora. Cada resposta vem corrigida e explicada,
-              vale pontos e faz o aluno avançar de fase. Tem ranking e contagem de dias seguidos de estudo.
-            </p>
-          </div>
-
-          <div class="gallery">
-            <figure class="shot shot-big">
-              <img src="assets/images/projetos/explainer-montagem.webp" width="1600" height="1000" loading="lazy" decoding="async"
-                   alt="Tela inicial do aluno no ExplAIner, com a escolha de matéria, tema, número de questões e dificuldade, e o mapa de fases ao lado" />
-              <figcaption>Tela inicial: matéria, tema, quantidade de questões e dificuldade.</figcaption>
-            </figure>
-            <figure class="shot">
-              <img src="assets/images/projetos/explainer-acerto.webp" width="1200" height="925" loading="lazy" decoding="async"
-                   alt="Questão respondida no ExplAIner, com a alternativa certa em verde e a explicação embaixo" />
-              <figcaption>Resposta corrigida com explicação.</figcaption>
-            </figure>
-            <figure class="shot">
-              <img src="assets/images/projetos/explainer-mapa.webp" width="1600" height="1000" loading="lazy" decoding="async"
-                   alt="Mapa de uma fase no ExplAIner, com questões certas, uma errada e a próxima liberada" />
-              <figcaption>Mapa da fase.</figcaption>
-            </figure>
-            <figure class="shot">
-              <img src="assets/images/projetos/explainer-ranking.webp" width="1600" height="1000" loading="lazy" decoding="async"
-                   alt="Ranking do ExplAIner com posição, dias seguidos, tempo ativo e pontos" />
-              <figcaption>Ranking.</figcaption>
-            </figure>
-          </div>
-
-          <div class="project-cols">
-            <div class="col">
-              <h4>Por que fizemos</h4>
               <p>
-                Estudar com listas prontas de exercícios cansa, e quase sempre o aluno só descobre por que errou
-                muito depois. A ideia foi ter sessões curtas, com questões diferentes a cada vez e a explicação
-                logo depois da resposta.
+                Plataforma de estudos para o Ensino Médio em que a IA cria questões na hora, corrige e explica
+                cada resposta. Tem fases, pontos e ranking.
               </p>
-              <h4>Tecnologias</h4>
+              <p class="card-mine"><strong>Minha parte:</strong> integração com o Gemini, validação das questões geradas, segurança, ranking e testes.</p>
               <ul class="chips">
-                <li>Python</li><li>Flask</li><li>SQLAlchemy</li><li>SQLite</li><li>MySQL</li>
-                <li>API do Google Gemini</li><li>JavaScript</li><li>HTML e CSS</li><li>pytest</li><li>Playwright</li>
+                <li>Python</li><li>Flask</li><li>SQLAlchemy</li><li>MySQL</li><li>Gemini API</li><li>JavaScript</li><li>Playwright</li>
               </ul>
-              <p class="project-links">
-                <a class="arrow" href="https://github.com/Alvaro3105/Explainer" target="_blank" rel="noopener">Código no GitHub</a>
-                <a class="arrow" href="https://alvaro3105.github.io/ExplainerCMI/" target="_blank" rel="noopener">Página de apresentação</a>
+              <p class="card-links">
+                <a href="https://github.com/Alvaro3105/Explainer" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://alvaro3105.github.io/ExplainerCMI/" target="_blank" rel="noopener">Apresentação</a>
               </p>
             </div>
+          </article>
 
-            <div class="col">
-              <h4>O que a plataforma faz</h4>
-              <ul class="list">
-                <li>Gera questões com o Google Gemini. Se ele falhar, tenta a OpenAI e depois um banco de questões local.</li>
-                <li>Descarta questões geradas com problema: incompletas, repetidas ou com explicação que contradiz o gabarito.</li>
-                <li>Busca em um catálogo com 14 matérias, 301 temas e 1.075 subtemas, aceitando texto sem acento e sinônimos.</li>
-                <li>Pontua conforme a dificuldade e só libera a próxima fase com pelo menos 60% de acertos.</li>
-                <li>Guarda as senhas como hash e limita tentativas de login e o uso da IA por aluno.</li>
-              </ul>
-            </div>
-
-            <div class="col col-mine">
-              <h4>O que eu fiz</h4>
+          <article class="card" id="helpdesk" aria-labelledby="helpdesk-title">
+            <div class="card-body">
+              <p class="card-meta">Projeto do curso · 2026</p>
+              <h3 id="helpdesk-title">Helpdesk API</h3>
               <p>
-                O grupo tinha seis pessoas. O repositório está na minha conta e a maior parte dos commits é minha.
-                Pelo histórico, as partes que ficaram comigo foram:
+                API REST para abrir e acompanhar chamados de suporte, organizada em camadas
+                (controllers, services e repositories), com regras de status e testes automatizados.
               </p>
-              <ul class="list">
-                <li>a integração com a API do Gemini e os testes dessa parte;</li>
-                <li>a validação das questões geradas, os limites de uso e outras proteções de segurança;</li>
-                <li>o catálogo com busca e o ranking;</li>
-                <li>testes de navegador da jornada do aluno, com Playwright;</li>
-                <li>a preparação para rodar com PostgreSQL e publicar no Render;</li>
-                <li>um minijogo escondido na logo e a documentação (README, casos de uso e diagramas).</li>
+              <ul class="chips">
+                <li>Python</li><li>Flask</li><li>SQLAlchemy</li><li>SQLite</li><li>unittest</li>
               </ul>
+              <p class="card-links">
+                <a href="https://github.com/Alvaro3105/Helpdesk" target="_blank" rel="noopener">GitHub</a>
+              </p>
             </div>
-          </div>
-        </article>
+          </article>
 
-        <!-- Helpdesk -->
-        <article class="project project-split project-code" id="helpdesk" aria-labelledby="helpdesk-title">
-          <div class="split-text">
-            <h3 id="helpdesk-title">Helpdesk API</h3>
-            <p class="project-meta">Projeto escolar, 2026</p>
-            <p class="project-summary">
-              Uma API REST para registrar chamados de suporte e acompanhar o atendimento. Fiz para praticar
-              a separação de um backend em camadas: as rotas ficam nos controllers, as regras nos services
-              e o acesso ao banco nos repositories.
-            </p>
-            <ul class="chips">
-              <li>Python</li><li>Flask</li><li>SQLAlchemy</li><li>SQLite</li><li>unittest</li>
-            </ul>
-            <p class="project-links">
-              <a class="arrow" href="https://github.com/Alvaro3105/Helpdesk" target="_blank" rel="noopener">Código no GitHub</a>
-            </p>
-          </div>
+          <article class="card" id="ibge" aria-labelledby="ibge-title">
+            <div class="card-body">
+              <p class="card-meta">Em grupo · 2026</p>
+              <h3 id="ibge-title">Deslocamento no Censo 2022</h3>
+              <p>
+                Análise do tempo de ida ao trabalho por meio de transporte e por cor ou raça, com dados
+                da API do IBGE e um painel interativo.
+              </p>
+              <ul class="chips">
+                <li>Python</li><li>pandas</li><li>Plotly</li><li>Streamlit</li>
+              </ul>
+              <p class="card-links">
+                <a href="https://github.com/Alvaro3105/Entrega-individual-python" target="_blank" rel="noopener">GitHub</a>
+              </p>
+            </div>
+          </article>
 
-          <div class="split-side">
-            <p>
-              A API tem cadastro de usuários e chamados, filtros de chamados abertos e de
-              prioridade alta, estatísticas gerais e testes automatizados com <code>unittest</code>.
-            </p>
-            <p>
-              A parte de que mais gosto é a regra de status. Um chamado só anda para a frente, de
-              <em>Aberto</em> para <em>Em atendimento</em> e depois para <em>Encerrado</em>, sem pular etapas.
-              Também existe um limite de cinco chamados de prioridade alta abertos por usuário.
-              Este é o trecho que cuida das transições:
-            </p>
-          </div>
+          <article class="card">
+            <div class="card-body">
+              <p class="card-meta">Curso · PHP</p>
+              <h3>CRUD de veículos</h3>
+              <p>Cadastro de veículos com consultas parametrizadas e validação no servidor.</p>
+              <ul class="chips"><li>PHP</li><li>PDO</li><li>MySQL</li></ul>
+              <p class="card-links"><a href="https://github.com/Alvaro3105/CRUD-em-PHP-PDO" target="_blank" rel="noopener">GitHub</a></p>
+            </div>
+          </article>
 
-          <figure class="code">
-            <figcaption>services/chamado_service.py</figcaption>
-<pre><code><span class="k">TRANSICOES_PERMITIDAS</span> = {
-    <span class="s">"Aberto"</span>: [<span class="s">"Em atendimento"</span>],
-    <span class="s">"Em atendimento"</span>: [<span class="s">"Encerrado"</span>],
-    <span class="s">"Encerrado"</span>: [],
-}
-
-<span class="d">def</span> <span class="f">_validar_transicao</span>(status_atual, novo_status):
-    <span class="d">if</span> novo_status <span class="d">not in</span> TRANSICOES_PERMITIDAS.get(status_atual, []):
-        <span class="d">raise</span> ValueError(
-            <span class="s">f"Transição de status inválida: {status_atual} -> {novo_status}"</span>
-        )</code></pre>
-          </figure>
-        </article>
-
-        <!-- IBGE -->
-        <article class="project project-split" id="ibge" aria-labelledby="ibge-title">
-          <div class="split-text">
-            <h3 id="ibge-title">Tempo de deslocamento no Censo 2022</h3>
-            <p class="project-meta">Trabalho em grupo de análise de dados, 2026</p>
-            <p class="project-summary">
-              No trabalho “Números que Falam”, cada integrante respondeu a uma pergunta com dados públicos.
-              A minha parte foi o tempo que as pessoas levam para chegar ao trabalho, por meio de transporte e por cor ou raça.
-            </p>
-            <p>
-              Busquei os dados na API do IBGE (SIDRA), tratei as tabelas com pandas e montei um painel em Streamlit.
-              Como o Censo informa o tempo em faixas (até 5 minutos, de 6 a 15, e assim por diante), calculei a
-              mediana pela fórmula de dados agrupados. Por isso os valores ao lado são estimativas.
-            </p>
-            <p>
-              O resultado que mais chamou atenção: em todos os meios de transporte, pessoas pretas levam mais tempo.
-              No trem ou metrô, a diferença passa de 14 minutos.
-            </p>
-            <ul class="chips">
-              <li>Python</li><li>pandas</li><li>Plotly</li><li>Streamlit</li><li>API do IBGE</li>
-            </ul>
-            <p class="project-links">
-              <a class="arrow" href="https://github.com/Alvaro3105/Entrega-individual-python" target="_blank" rel="noopener">Código no GitHub</a>
-            </p>
-          </div>
-
-          <figure class="chart">
-            <figcaption>
-              <strong>Mediana estimada do tempo até o trabalho</strong>
-              <span>Em minutos, por meio de transporte</span>
-            </figcaption>
-            <ul class="legend" aria-hidden="true">
-              <li><i class="sw sw-a"></i>Pessoas brancas</li>
-              <li><i class="sw sw-b"></i>Pessoas pretas</li>
-            </ul>
-            <table class="bars">
-              <caption class="sr-only">Mediana estimada do tempo até o trabalho, em minutos</caption>
-              <thead>
-                <tr><th class="sr-only" scope="col">Meio de transporte</th><th class="sr-only" scope="col">Pessoas brancas</th><th class="sr-only" scope="col">Pessoas pretas</th></tr>
-              </thead>
-              <tbody>
-                <tr><th scope="row">A pé</th><td style="--v:10.6"><span>10,6</span></td><td style="--v:14.0"><span>14,0</span></td></tr>
-                <tr><th scope="row">Automóvel</th><td style="--v:17.8"><span>17,8</span></td><td style="--v:22.2"><span>22,2</span></td></tr>
-                <tr><th scope="row">Ônibus</th><td style="--v:43.3"><span>43,3</span></td><td style="--v:48.1"><span>48,1</span></td></tr>
-                <tr><th scope="row">BRT</th><td style="--v:59.9"><span>59,9</span></td><td style="--v:68.5"><span>68,5</span></td></tr>
-                <tr><th scope="row">Trem ou metrô</th><td style="--v:57.5"><span>57,5</span></td><td style="--v:71.7"><span>71,7</span></td></tr>
-              </tbody>
-            </table>
-            <p class="chart-note">Fonte: IBGE, Censo Demográfico 2022, tabela SIDRA 10330.</p>
-          </figure>
-        </article>
-
-        <!-- Outros -->
-        <div class="others">
-          <h3>Outros trabalhos do curso</h3>
-          <ul class="others-grid">
-            <li>
-              <a href="https://github.com/Alvaro3105/CRUD-em-PHP-PDO" target="_blank" rel="noopener">CRUD de veículos</a>
-              <p>PHP e MySQL, com consultas parametrizadas e validação no servidor.</p>
-            </li>
-            <li>
-              <a href="https://github.com/Alvaro3105/Atividade_seguranca_TPA" target="_blank" rel="noopener">Segurança em Laravel</a>
+          <article class="card">
+            <div class="card-body">
+              <p class="card-meta">Curso · Laravel</p>
+              <h3>Segurança em Laravel</h3>
               <p>Login, middleware e rotas protegidas.</p>
-            </li>
-            <li>
-              <a href="https://github.com/Alvaro3105/Analise_de_dados" target="_blank" rel="noopener">Análise de transações</a>
-              <p>pandas e Matplotlib, procurando possíveis anomalias em dados simulados.</p>
-            </li>
-            <li>
-              <a href="https://github.com/Alvaro3105/projeto-final-crud-varejo" target="_blank" rel="noopener">Cadastro de clientes e fornecedores</a>
-              <p>Programa desktop em C# com Windows Forms.</p>
-            </li>
-          </ul>
-          <p class="others-more">O resto está no <a href="https://github.com/Alvaro3105?tab=repositories" target="_blank" rel="noopener">meu GitHub</a>.</p>
+              <ul class="chips"><li>PHP</li><li>Laravel</li><li>Blade</li></ul>
+              <p class="card-links"><a href="https://github.com/Alvaro3105/Atividade_seguranca_TPA" target="_blank" rel="noopener">GitHub</a></p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <p class="card-meta">Curso · Dados</p>
+              <h3>Análise de transações</h3>
+              <p>Busca de possíveis anomalias em transações simuladas.</p>
+              <ul class="chips"><li>Python</li><li>pandas</li><li>Matplotlib</li></ul>
+              <p class="card-links"><a href="https://github.com/Alvaro3105/Analise_de_dados" target="_blank" rel="noopener">GitHub</a></p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <p class="card-meta">Curso · Desktop</p>
+              <h3>Cadastro de clientes</h3>
+              <p>Programa desktop para cadastrar clientes e fornecedores.</p>
+              <ul class="chips"><li>C#</li><li>Windows Forms</li></ul>
+              <p class="card-links"><a href="https://github.com/Alvaro3105/projeto-final-crud-varejo" target="_blank" rel="noopener">GitHub</a></p>
+            </div>
+          </article>
         </div>
+
+        <p class="others-more">Mais projetos no <a href="https://github.com/Alvaro3105?tab=repositories" target="_blank" rel="noopener">meu GitHub</a>.</p>
       </div>
     </section>
 
@@ -454,6 +341,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=6" defer></script>
+  <script src="assets/js/main.js?v=7" defer></script>
 </body>
 </html>

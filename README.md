@@ -12,7 +12,7 @@ O visual usa azul cobalto no topo e no contato, fundo claro cor de papel no rest
 Seções, nesta ordem:
 
 1. **Apresentação:** foto no DevFest Belo Horizonte, quem sou, o que procuro, links (GitHub, LinkedIn, currículo) e um aviãozinho que voa uma vez ao abrir a página.
-2. **Projetos:** ExplAIner (com capturas de tela), Helpdesk API (com um trecho real do código), a análise do Censo 2022 (com um gráfico de barras feito com a própria tabela) e uma lista de outros trabalhos.
+2. **Projetos:** cartões com um resumo curto de cada projeto, as tecnologias e o link do GitHub. O ExplAIner aparece em destaque, com uma captura de tela.
 3. **Sobre mim:** trajetória, interesses e o que sei usar, separando o que já usei em projeto do que só estudei no curso.
 4. **Formação:** COTEMIG, PUC Minas e certificados em PDF.
 5. **Contato:** e-mail com botão de copiar, LinkedIn, GitHub e currículo.
@@ -40,7 +40,7 @@ Portfolio/
 
 ## Como atualizar
 
-- **Textos e projetos:** tudo fica em `index.html`. Cada projeto é um `<article class="project">`; copie um existente para criar outro.
+- **Textos e projetos:** tudo fica em `index.html`. Cada projeto é um `<article class="card">`; copie um existente para criar outro.
 - **O que sei usar:** na lista `.skills`, o texto principal é o que já foi usado em projeto e o `<span class="study">` é o que só foi estudado.
 - **Cores e fontes:** variáveis no início de `assets/css/style.css`.
 - **Currículo:** substitua `assets/docs/Curriculo_Alvaro_Pires_de_Souza.pdf` mantendo o nome.
