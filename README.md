@@ -7,7 +7,7 @@ Site pessoal de **Álvaro Pires de Souza**, desenvolvedor de software em início
 ## Como o site é feito
 
 Uma página só, em HTML, CSS e JavaScript, sem frameworks e sem etapa de build, publicada no GitHub Pages.
-O visual usa azul cobalto no topo e no contato, fundo claro cor de papel no resto e um amarelo tirado da foto do DevFest. A fonte é a Archivo, mais larga nos títulos.
+O visual é escuro, em azul-marinho, com destaques em azul, o contato em um bloco azul forte e um amarelo tirado da foto do DevFest. A fonte é a Archivo, mais larga nos títulos.
 
 Seções, nesta ordem:
 
