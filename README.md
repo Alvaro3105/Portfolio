@@ -26,7 +26,7 @@ Portfolio/
 ├── index.html              # todo o conteúdo
 ├── assets/
 │   ├── css/style.css       # cores e fontes no :root, depois os estilos de cada seção
-│   ├── js/main.js          # botão de copiar o e-mail e ano do rodapé
+│   ├── js/main.js          # copiar o e-mail, voo do aviãozinho e ano do rodapé
 │   ├── images/
 │   │   ├── projetos/       # capturas do ExplAIner
 │   │   ├── retrato.webp
