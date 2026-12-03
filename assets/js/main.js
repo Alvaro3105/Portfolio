@@ -1,5 +1,5 @@
 // Álvaro Pires · portfólio
-// Só o necessário: copiar o e-mail e atualizar o ano do rodapé.
+// Copiar o e-mail, animar o aviãozinho do topo e atualizar o ano do rodapé.
 
 (() => {
   const button = document.getElementById("copyEmail");
@@ -39,6 +39,18 @@
         if (status) status.textContent = "";
       }, 2000);
     });
+  }
+
+  // Aviãozinho do topo: voa uma vez. Com "reduzir movimento", já aparece no destino.
+  const voo = document.getElementById("voo");
+  if (voo && typeof voo.beginElement === "function") {
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) {
+      voo.setAttribute("dur", "0.001s");
+      voo.beginElement();
+    } else {
+      setTimeout(() => voo.beginElement(), 350);
+    }
   }
 
   const year = document.getElementById("year");

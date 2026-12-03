@@ -44,7 +44,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" />
-  <link rel="stylesheet" href="assets/css/style.css?v=3" />
+  <link rel="stylesheet" href="assets/css/style.css?v=5" />
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -74,6 +74,18 @@
           <h1 id="intro-title">Álvaro Pires</h1>
           <p class="intro-role">Desenvolvedor de software em início de carreira<br />Nova Lima, MG</p>
         </div>
+        <!-- Rota de voo: um aceno ao meu interesse por aviação -->
+        <svg class="route" viewBox="-12 -92 316 104" aria-hidden="true" focusable="false">
+          <path id="rota" class="route-path" d="M0 0 C 70 -6, 150 -40, 210 -62 S 280 -82, 296 -80" />
+          <circle class="route-dot" cx="0" cy="0" r="3" />
+          <g class="route-plane">
+            <path transform="scale(1.35)" d="M8 0 L-4 -1.6 L-8 -6.5 L-10 -6.5 L-7.5 -1.4 L-11 -1 L-13 -3.4 L-14.5 -3.4 L-13.5 0 L-14.5 3.4 L-13 3.4 L-11 1 L-7.5 1.4 L-10 6.5 L-8 6.5 L-4 1.6 Z" />
+            <animateMotion id="voo" dur="2.6s" begin="indefinite" fill="freeze" rotate="auto"
+                           calcMode="spline" keyTimes="0;1" keySplines="0.35 0 0.25 1">
+              <mpath href="#rota" />
+            </animateMotion>
+          </g>
+        </svg>
       </div>
 
       <div class="intro-text">
@@ -297,7 +309,7 @@ def _validar_transicao(status_atual, novo_status):
           <p>
             Além de backend, tenho interesse em engenharia de software, engenharia de dados,
             inteligência artificial e machine learning, e segurança cibernética. Quero entrar numa equipe
-            onde eu possa aprender com pessoas mais experientes. Fora do computador, gosto de aviação.
+            onde eu possa aprender com pessoas mais experientes. Fora do computador, sou fã de aviação. É por isso que tem um aviãozinho lá no topo da página.
           </p>
         </div>
 
@@ -383,6 +395,6 @@ def _validar_transicao(status_atual, novo_status):
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=3" defer></script>
+  <script src="assets/js/main.js?v=5" defer></script>
 </body>
 </html>
