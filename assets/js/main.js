@@ -1,58 +1,21 @@
-// Álvaro Pires · portfólio
-// Copiar o e-mail, animar o aviãozinho do topo e atualizar o ano do rodapé.
+// Ponto de entrada: cada módulo cuida de uma interação da página.
+import { initHeader } from "./modules/header.js";
+import { initReveal } from "./modules/reveal.js";
+import { initTrace } from "./modules/trace.js";
+import { initGallery } from "./modules/gallery.js";
+import { initCopy } from "./modules/copy.js";
+import { initSpotlight } from "./modules/spotlight.js";
 
-(() => {
-  const button = document.getElementById("copyEmail");
-  const status = document.getElementById("copyStatus");
+const modules = [initHeader, initReveal, initTrace, initGallery, initCopy, initSpotlight];
 
-  const copyWithFallback = (text) => {
-    const field = document.createElement("textarea");
-    field.value = text;
-    field.setAttribute("readonly", "");
-    field.style.position = "fixed";
-    field.style.opacity = "0";
-    document.body.appendChild(field);
-    field.select();
-    const ok = document.execCommand("copy");
-    field.remove();
-    return ok;
-  };
-
-  if (button) {
-    let timer;
-    button.addEventListener("click", async () => {
-      const email = button.dataset.email;
-      let copied = false;
-      try {
-        await navigator.clipboard.writeText(email);
-        copied = true;
-      } catch {
-        copied = copyWithFallback(email);
-      }
-      if (!copied) return;
-
-      button.textContent = "Copiado";
-      if (status) status.textContent = "E-mail copiado.";
-      clearTimeout(timer);
-      timer = setTimeout(() => {
-        button.textContent = "Copiar";
-        if (status) status.textContent = "";
-      }, 2000);
-    });
+for (const init of modules) {
+  try {
+    init();
+  } catch (error) {
+    // Um módulo com problema não derruba os outros.
+    console.error(error);
   }
+}
 
-  // Aviãozinho do topo: voa uma vez. Com "reduzir movimento", já aparece no destino.
-  const voo = document.getElementById("voo");
-  if (voo && typeof voo.beginElement === "function") {
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduce) {
-      voo.setAttribute("dur", "0.001s");
-      voo.beginElement();
-    } else {
-      setTimeout(() => voo.beginElement(), 350);
-    }
-  }
-
-  const year = document.getElementById("year");
-  if (year) year.textContent = new Date().getFullYear();
-})();
+const year = document.querySelector("[data-year]");
+if (year) year.textContent = String(new Date().getFullYear());
